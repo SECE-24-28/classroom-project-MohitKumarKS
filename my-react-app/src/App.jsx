@@ -4,12 +4,14 @@ import "./App.css";
 //import Webcomponent from "./day_1/task1/media.jsx";
 //import Webcomponent from "./day_2/task2/media.jsx";
 //import Position from "./day_2/positioning/position-component.jsx";
-import TrustedBy from "./day_3/day_2/task3/trusted-by-component.jsx";
+// import TrustedBy from "./day_3/day_2/task3/trusted-by-component.jsx";
+// import Webcomponent from "./day_4/task4/media.jsx";
+import Webcomponent from "./day_4/task5/media.jsx";
 function App() {
   //return<HelloWorldComponent/>;
   // return <Form />;
-  //return<Webcomponent/>;
+  return<Webcomponent/>;
   //return<Position/>;
-  return<TrustedBy/>;
+  // return<TrustedBy/>;
 }
 export default App;
