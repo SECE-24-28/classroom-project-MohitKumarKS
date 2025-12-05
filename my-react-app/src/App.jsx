@@ -6,7 +6,8 @@ import "./App.css";
 //import Position from "./day_2/positioning/position-component.jsx";
 // import TrustedBy from "./day_3/day_2/task3/trusted-by-component.jsx";
 // import Webcomponent from "./day_4/task4/media.jsx";
-import Webcomponent from "./day_4/task5/media.jsx";
+// import Webcomponent from "./day_4/task5/media.jsx";
+import Webcomponent from "./day_5/task5/our-promise.jsx";
 function App() {
   //return<HelloWorldComponent/>;
   // return <Form />;
