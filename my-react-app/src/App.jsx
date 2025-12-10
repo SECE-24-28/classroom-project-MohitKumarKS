@@ -1,30 +1,36 @@
 import "./App.css";
-import { Routes, Route } from "react-router-dom";
-// import HelloWorldComponent from "./day_1/hello-world/hello-world-component";
-// import Form from "./day_1/form/form.jsx";
-//import Webcomponent from "./day_1/task1/media.jsx";
-//import Webcomponent from "./day_2/task2/media.jsx";
-//import Position from "./day_2/positioning/position-component.jsx";
-// import TrustedBy from "./day_3/day_2/task3/trusted-by-component.jsx";
-// import Webcomponent from "./day_4/task4/media.jsx";
-// import Webcomponent from "./day_4/task5/media.jsx";
-// import Webcomponent from "./day_5/task5/our-promise.jsx";
-import UseStateComponent from "./day_6/props-practice/use-state-component";
+import ContactasComponent from "./assingment/contactas-component";
+import HeadingComponent from "./Heading/Heading-component";
+import ImpactComponent from "./Impact/impact-component";
+import LeadersTomorrowComponent from "./leaders-tommorow/leaders-tommorow-component";
+import MyportfolioComponent from "./MyPortfolio/Myportfolio-component";
+import HelloWorldComponent from "./hello-world/hello-world-component.jsx";
+import OurPromiseComponent from "./OurPromise/ourpromise-component.jsx";
+import TrustedbyComponent from "./trusted-by/trusted-by-component";
+import { Routes, Route, Form } from "react-router-dom";
+import UsestateformComponent from "./use-state-form/use-state-form-component.jsx";
+import FormComponent from "./Assingment2/Form-component.jsx";
+import AdditionOperationComponent from "./addFruit/add-fruit-component.jsx";
+
 function App() {
   return (
     <div>
-      <routes>
-        <Route
-          path="./day_6/props-practice/use-state-practice"
-          element={<UseStateComponent />}
-        />
-      </routes>
+      <Routes>
+        <Route path="/" element={<HeadingComponent />} />
+        <Route path="/impact" element={<ImpactComponent />} />
+        <Route path="/leaders-tommorow" element={<LeadersTomorrowComponent />} />
+        <Route path="/my-portfolio" element={<MyportfolioComponent />} />
+        <Route path="/hello-world" element={<HelloWorldComponent />} />
+        <Route path="/our-promise" element={<OurPromiseComponent />} />
+        <Route path="/trusted-by" element={<TrustedbyComponent />} />
+        <Route path="/contact-as" element={<ContactasComponent />} />
+        <Route path="/trusted-by" element={<TrustedbyComponent />} />
+        <Route path="/useform" element={<UsestateformComponent/>} />
+        <Route path="/form" element={<FormComponent/>} />
+        <Route path="/addFruit" element={<AdditionOperationComponent/>} />
+      </Routes>
     </div>
   );
-  //return<HelloWorldComponent/>;
-  // return <Form />;
-  // return<Webcomponent/>;
-  //return<Position/>;
-  // return<TrustedBy/>;
 }
+
 export default App;
