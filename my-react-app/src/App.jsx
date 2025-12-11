@@ -11,7 +11,8 @@ import { Routes, Route, Form } from "react-router-dom";
 import UsestateformComponent from "./use-state-form/use-state-form-component.jsx";
 import FormComponent from "./Assingment2/Form-component.jsx";
 import AdditionOperationComponent from "./addFruit/add-fruit-component.jsx";
-
+import SignupFormComponent from "./signup-form-api/signup-form-component.jsx";
+import UserFetchViaEmail from "./user-fetch-via-email/user-fetch-via-email.jsx"
 function App() {
   return (
     <div>
@@ -28,7 +29,9 @@ function App() {
         <Route path="/useform" element={<UsestateformComponent/>} />
         <Route path="/form" element={<FormComponent/>} />
         <Route path="/addFruit" element={<AdditionOperationComponent/>} />
-      </Routes>
+        <Route path="/signup" element={<SignupFormComponent/>} />
+        <Route path="fetchbyemail" element={<UserFetchViaEmail/>} />
+       </Routes>
     </div>
   );
 }
